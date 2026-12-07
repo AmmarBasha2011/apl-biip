@@ -1,0 +1,20 @@
+{
+  "name": "biip",
+  "package": "biip",
+  "version": "1.0.0",
+  "title": "مكتبة biip — مكتبة biip للغة APL للغة APL",
+  "description": "مكتبة biip للغة APL. كلمات عربية للغة APL تلف حزمة biip.",
+  "entry": "biip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biip"
+}
