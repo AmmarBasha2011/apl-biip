@@ -3,7 +3,7 @@
  "package": "biip",
  "version": "1.0.0",
  "title": "مكتبة biip للغة APL",
- "description": "مكتبة biip للغة APL. كلمات عربية للغة APL تلف حزمة biip.",
+ "description": "قراءة بيانات الباركود بأسماء عربية: أرقام GTIN وأرقام التحقق في GS1.",
  "entry": "biip_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
